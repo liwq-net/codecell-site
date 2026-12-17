@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深圳市积木软件有限公司</title>
+<meta name="description" content="深圳市积木软件有限公司 · Shenzhen Jimu Software Co., Ltd.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #16181d; --muted: #5b6472; --line: #e6e8ee;
+    --brand: #fe2020; --card: #f7f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --fg:#e8eaf0; --muted:#98a1b3; --line:#22252c; --card:#151922; }
+  }
+  * { box-sizing: border-box; }
+  html,body { margin:0; padding:0; background:var(--bg); color:var(--fg);
+    font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+    line-height: 1.65; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header .wrap { display:flex; align-items:center; gap:12px; padding: 26px 24px 0; }
+  .mark { width: 32px; height: 32px; border-radius: 7px; background: var(--brand); display:grid; place-items:center;
+    color:#fff; font-weight:700; font-size:14px; letter-spacing:-0.5px; }
+  .brand-cn { font-weight: 650; font-size: 15px; }
+  .brand-en { color: var(--muted); font-size: 12px; }
+  main { padding: 72px 0 56px; min-height: 62vh; }
+  h1 { font-size: 28px; line-height: 1.35; margin: 0 0 10px; letter-spacing: -0.5px; }
+  p.lead { color: var(--muted); font-size: 16px; margin: 0; max-width: 560px; }
+  .card { margin-top: 40px; background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 20px 22px; }
+  .card h2 { margin: 0 0 6px; font-size: 17px; font-weight: 650; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); padding: 20px 0 34px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 560px) { h1 { font-size: 23px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="mark">积木</div>
+    <div>
+      <div class="brand-cn">深圳市积木软件有限公司</div>
+      <div class="brand-en">Shenzhen Jimu Software Co., Ltd.</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>做给信息学奥赛选手的编程工具</h1>
+  <p class="lead">深圳市积木软件有限公司专注于青少年信息学教育软件。</p>
+
+  <div class="card">
+    <h2>noi-C++</h2>
+    <p>面向 NOI / CSP 选手的 Windows 桌面 C++ 集成开发环境，内置编译工具链与代码补全，安装即用。</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 深圳市积木软件有限公司</div>
+</footer>
+</body>
+</html>
